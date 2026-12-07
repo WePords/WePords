@@ -4,7 +4,9 @@ I'm Tony, a frontend developer who are currently exploring backend and LLM.
 
 I'm curious about everything and always exploring 😆
 
-🔭 I’m currently working with a team of 7 members maintaining the college website.
+🔭 I’m currently working:
+       with a team of 7 members maintaining the college website.
+       as a fullstack dev intern.
 
 📫 How to reach me: tonytstark21@gmail.com
 
